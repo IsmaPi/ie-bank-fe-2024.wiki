@@ -115,4 +115,5 @@ Relationships:
 
 # Software Quality Assurance (SQA) Requirements
 Testing Approach: The main idea is to test the whole system using both functional and non-functional tests. Functional tests cover account operations such as create, view, and delete, while non-functional tests validate performance, security, and reliability. Unit tests test the backend logic, and integration tests verify API interactions with the database.
+
 Tests to be Performed: The functional tests performed cover input validation, account CRUD operations, and access control, depending on the user's roles. The non-functional tests will test response times, service uptime, and load handling. The results will always aim for the highest possible traceability, depending on the tests.
